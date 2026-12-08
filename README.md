@@ -12,8 +12,6 @@ This includes:
 
 Outside of work:
 
-📚 I love reading and am on pace to read 14 books in 2026!
-
-👟 I'm an avid runner and have run close to 450 miles this year.
-
-🏈 I'm a big fan of Gopher football.
+* I love reading and am on pace to read 14 books in 2026!
+* I'm an avid runner and have run close to 450 miles this year.
+* I'm a big fan of Gopher football.
